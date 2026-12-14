@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0a16">
+  <meta name="description" content="AITB Ideas — שתפו רעיונות, הצביעו ועקבו אחרי ההצעות לקהילה.">
+  <title>AITB Ideas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="AITB Ideas home"><span class="brand-mark">A</span><span>AITB <b>IDEAS</b></span></a>
+    <a class="github-link" href="https://github.com/jjjbnm/My-ideas" target="_blank" rel="noreferrer">קוד פתוח <span>↗</span></a>
+  </header>
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow"><span class="live-dot"></span> COMMUNITY IDEAS HUB</div>
+      <h1>יש לך רעיון?<br><span>בוא נשדרג את AITB.</span></h1>
+      <p class="hero-copy">מקום אחד לרעיונות, הצעות ושיפורים לקהילה. משתפים רעיון, נותנים הצבעה ועוקבים אחרי ההתקדמות.</p>
+      <a class="primary-button" id="submitTop" href="https://github.com/jjjbnm/My-ideas/issues/new?title=%5BIdea%5D%20&body=##%20%D7%94%D7%A8%D7%A2%D7%99%D7%95%D7%9F%0A%0A##%20%D7%90%D7%99%D7%9A%20%D7%96%D7%94%20%D7%99%D7%A2%D7%96%D7%95%D7%A8%3F%0A">＋ הצעת רעיון חדש</a>
+      <div class="hero-note">כל רעיון יכול להפוך לשיפור אמיתי ✨</div>
+    </section>
+    <section class="stats" aria-label="סטטיסטיקות">
+      <div class="stat"><span class="stat-icon">💡</span><div><strong id="totalCount">—</strong><small>רעיונות בקהילה</small></div></div>
+      <div class="stat"><span class="stat-icon">🚀</span><div><strong id="progressCount">—</strong><small>בתהליך / מתוכנן</small></div></div>
+      <div class="stat"><span class="stat-icon">✅</span><div><strong id="doneCount">—</strong><small>הושלמו</small></div></div>
+    </section>
+    <section class="ideas-section">
+      <div class="section-heading"><div><div class="eyebrow">THE COMMUNITY BOARD</div><h2>לוח הרעיונות</h2></div><span class="updated" id="updated">טוען רעיונות…</span></div>
+      <div class="toolbar">
+        <label class="searchbox"><span>⌕</span><input id="search" type="search" placeholder="חיפוש רעיון…" autocomplete="off"></label>
+        <select id="sort" aria-label="מיון"><option value="newest">החדשים ביותר</option><option value="oldest">הישנים ביותר</option><option value="votes">הכי פופולריים</option></select>
+      </div>
+      <nav class="filters" aria-label="סינון רעיונות">
+        <button class="filter active" data-filter="all">הכול</button>
+        <button class="filter" data-filter="new">חדש</button>
+        <button class="filter" data-filter="planned">מתוכנן</button>
+        <button class="filter" data-filter="progress">בתהליך</button>
+        <button class="filter" data-filter="done">הושלם</button>
+      </nav>
+      <div id="ideas" class="ideas-grid"><div class="loading-card"><span class="spinner"></span> טוען את הרעיונות מהקהילה…</div></div>
+      <div id="empty" class="empty-state" hidden><span>🪄</span><h3>עוד אין רעיונות כאן</h3><p>אפשר להיות הראשון שמציע רעיון!</p><a class="secondary-button" href="https://github.com/jjjbnm/My-ideas/issues/new?title=%5BIdea%5D%20" target="_blank" rel="noreferrer">הצעת רעיון</a></div>
+      <div id="error" class="error-state" hidden>לא הצלחנו לטעון רעיונות כרגע. אפשר לנסות שוב בעוד רגע.</div>
+    </section>
+    <section class="bottom-cta"><div><span class="eyebrow">MAKE A DIFFERENCE</span><h2>יש לך רעיון ששווה לשתף?</h2><p>גם הצעה קטנה יכולה לעשות שינוי גדול.</p></div><a class="primary-button" href="https://github.com/jjjbnm/My-ideas/issues/new?title=%5BIdea%5D%20&body=##%20%D7%94%D7%A8%D7%A2%D7%99%D7%95%D7%9F%0A%0A##%20%D7%90%D7%99%D7%9A%20%D7%96%D7%94%20%D7%99%D7%A2%D7%96%D7%95%D7%A8%3F%0A" target="_blank" rel="noreferrer">＋ שתף רעיון</a></section>
+  </main>
+  <footer><span>AITB IDEAS</span><span>נבנה עבור הקהילה, עם 💜</span></footer>
+  <script src="/app.js" defer></script>
+</body>
+</html>
